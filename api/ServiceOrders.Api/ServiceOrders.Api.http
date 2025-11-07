@@ -1,0 +1,6 @@
+@ServiceOrders.Api_HostAddress = http://localhost:5231
+
+GET {{ServiceOrders.Api_HostAddress}}/api/clients
+Accept: application/json
+
+###
