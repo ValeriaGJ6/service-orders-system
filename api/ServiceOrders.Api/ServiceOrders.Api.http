@@ -4,3 +4,13 @@ GET {{ServiceOrders.Api_HostAddress}}/api/clients
 Accept: application/json
 
 ###
+
+POST http://localhost:5231/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "1234"
+}
+
+###
